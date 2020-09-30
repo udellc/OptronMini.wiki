@@ -4,7 +4,7 @@
 
 This guide will walk you through:
 * Optron Mini Overview
-* acquiring parts
+* Acquiring parts
 * Soldering the PCB
 * Assembly
 * Arduino IDE Download and Setup
