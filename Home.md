@@ -13,4 +13,3 @@ This guide will walk you through:
 
 Please click the links above to get started!
 Questions? Contact myoptron@gmail.com 
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
