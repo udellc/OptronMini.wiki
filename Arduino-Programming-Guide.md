@@ -18,7 +18,7 @@ Unzip the folder
 Find and open the following file with the Arduino IDE Application:
 
 OptronMini > Code > M4_OptronMinixx.xx.xx > M4_OptronMinixx.xx.xx.ino
-
+(x's indicate the version number of the code and will change often).
 The opened window should look like:
 
 -screenshot here-
