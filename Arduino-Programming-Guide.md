@@ -8,7 +8,8 @@ https://learn.adafruit.com/introducing-adafruit-itsybitsy-m4/using-with-arduino-
 
 You will now be able to push code from your computer IDE to the Adafruit M4 ItsyBitsy!
 
-##Download Optron Mini Code
+## Download Optron Mini Code
+
 Click the green CODE download button on the top-right of the Optron Mini repo page.
 https://github.com/udellc/OptronMini/
 Unzip the folder
