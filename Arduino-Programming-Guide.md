@@ -30,10 +30,16 @@ There are three tabs that organize the code into major sections.
 
 ## Compile and upload
 First - connect a USB data cable (some USB cables are only intended for charging and will not work) from the M4 Itsy Bitsy micro USB port to the computer USB port.
+
 If you haven't already done so in the Arduino IDE go to: Tools > Board > Adafruit ItsyBitsy M4 (SAMD51)
+
 Then go to: Tools > Port 
+
 Choose the USB COM port (PC) or usbserialxxxx port (Mac) that corresponds with the Adafruit board
+
 -screenshot here-
+
 Click the Check circle button at the top left of the IDE window to compile. Wait for message on the console to indicate successful compilation.
+
 Click the Arrow button beside the Check button to upload the code to the M4.
 See troubleshooting guide if there are complications at this stage.
