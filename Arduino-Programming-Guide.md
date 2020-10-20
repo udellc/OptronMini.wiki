@@ -37,7 +37,7 @@ Note, there are many different flavors of ItsyBitsy board profiles to choose fro
 
 Then go to: Tools > Port 
 
-Choose the USB COM port (PC) or usbserialxxxx port (Mac) that corresponds with the Adafruit board
+Choose the USB COM# port (PC) or dev/cu.usbmodemxxxx (Mac) that corresponds with the Adafruit board
 
 -screenshot here-
 
