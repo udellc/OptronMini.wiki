@@ -15,6 +15,14 @@ https://github.com/udellc/OptronMini/
 
 Unzip the folder
 
+## Installing Dependencies:
+Find the following folder:
+OptronMini > Code > dependencies
+
+Drag-Drop or copy the two folders inside (Adafruit_DotStar-master and AsyncDelay) Into the following folder on your computer:
+(Users) / Documents / Arduino / libraries / (folders go here)
+
+## Optron Mini Arduino code:
 Find and open the following file with the Arduino IDE Application:
 
 OptronMini > Code > M4_OptronMinixx.xx.xx > M4_OptronMinixx.xx.xx.ino
