@@ -1,5 +1,5 @@
 ## Program Optron Mini
-###Install Arduino IDE and configure to program M4 Itsy Bitsy:
+### Install Arduino IDE and configure to program M4 Itsy Bitsy:
 Follow instructions at this link:
 https://learn.adafruit.com/introducing-adafruit-itsybitsy-m4/setup
 
@@ -23,8 +23,9 @@ LEDPatterns.ino: All Serial LED commands and LED pattern functions are found her
 Sensors.ino: All Sensor code is found here
 
 ##Compile and upload
+
 First - connect a USB data cable (some USB cables are only intended for charging and will not work) from the M4 Itsy Bitsy micro USB port to the computer USB port.
-If you havent already done so in the Arduino IDE go to: Tools > Board > Adafruit ItsyBitsy M4 (SAMD51)
+If you haven't already done so in the Arduino IDE go to: Tools > Board > Adafruit ItsyBitsy M4 (SAMD51)
 Then go to: Tools > Port 
 Choose the USB COM port (PC) or usbserialxxxx port (Mac) that corresponds with the Adafruit board
 -screenshot here-
