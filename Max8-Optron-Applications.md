@@ -6,15 +6,16 @@ Open Max 8 Application so the support folders you need to place the support file
 
 You may want to create an account for authorization
 
-## Download Loom Tools for Max:
-* Go to: [https://github.com/OPEnSLab-OSU/Max-Loom2](https://github.com/OPEnSLab-OSU/Max-Loom2)
+## Download Optron Mini Repo:
+* Go to: [https://github.com/udellc/OptronMini](https://github.com/udellc/OptronMini)
 * Click the green button on the right to download the .zip of the repo.
 * Unzip
 
-Find these three folders:
+Find these 4 folders in MaxMSP > Library:
 * Loom2
 * MPG
 * Optron
+* soundLib
 
 Drag these folders into the following folder on your computer: 
 
@@ -49,5 +50,9 @@ You only need to download the VCP drivers.
 * Quit Max, you may need to restart your computer too.
 * Reopen Max8
 
+## Open the Mini App:
+Open the following
+(User) > Documents > Max 8 > Library > Optron > __OptronMiniApp.maxpat
+
 ## Try Things Out:
-On your computer, Open (User) > Documents > Max 8 > Library > Loom2 > _DataProcessor.MPG.maxpat
+In your unzipped Optron Mini Github folder, MaxMSP > Projects > OptronMini > Techolettes
