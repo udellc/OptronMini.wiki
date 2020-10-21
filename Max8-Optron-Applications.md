@@ -49,10 +49,3 @@ You only need to download the VCP drivers.
 ## reStart and reOpen Max 8:
 * Quit Max, you may need to restart your computer too.
 * Reopen Max8
-
-## Open the Mini App:
-Open the following
-(User) > Documents > Max 8 > Library > Optron > __OptronMiniApp.maxpat
-
-## Try Things Out:
-In your unzipped Optron Mini Github folder, MaxMSP > Projects > OptronMini > Techolettes
