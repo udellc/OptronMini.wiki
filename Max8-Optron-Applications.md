@@ -5,7 +5,7 @@ Go to Cycling 74 and download the version for your operating system.
 Open Max 8 Application so the support folders you need to place the support files generate in your Documents folder.
 
 You may want to create an account for authorization
-
+![Alt Text](00.DownloadMzx.gif)
 ![](00.DownloadMzx.gif)
 
 ## Download Optron Mini Repo:
