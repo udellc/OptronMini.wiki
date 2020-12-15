@@ -35,7 +35,7 @@ Choose the operating system that matches your computer and download.
 [Direct Link](https://www.oracle.com/java/technologies/javase-jdk14-downloads.html)
 
 ## Download the FTDI VCP drivers (virtual com port)
-[ftdichip.com/drivers/vcp.htm](www.ftdichip.com/drivers/vcp.htm)
+[ftdichip.com/drivers/vcp.htm](ftdichip.com/drivers/vcp.htm)
 
 Don't download the D2xx drivers.
 You only need to download the VCP drivers.
