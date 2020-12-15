@@ -42,7 +42,7 @@ You only need to download the VCP drivers.
 (make sure to download the executable version for your operating system)
 
 ## Download Link Tools:
-* From the Max 8 application, look for the menu item > Package manager
+* From the Max 8 application, look for the menu item File > Show Package manager
 * Top right corner, type “link” in the search bar
 * Install Link by Cycling ‘74
 
