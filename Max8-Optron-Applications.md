@@ -6,6 +6,8 @@ Open Max 8 Application so the support folders you need to place the support file
 
 You may want to create an account for authorization
 
+![](00.DownloadMzx.gif)
+
 ## Download Optron Mini Repo:
 * Go to: [https://github.com/udellc/OptronMini](https://github.com/udellc/OptronMini)
 * Click the green button on the right to download the .zip of the repo.
