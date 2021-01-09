@@ -30,7 +30,7 @@ Find the OptronMini folder in MaxMSP > Projects
 Drag OptronMini folder into:
 
 (User) > Documents > Max 8 > Projects
-![Alt Text](https://github.com/udellc/OptronMini/blob/master/pics/Installation/02.MaxLib.gif)
+![Alt Text](https://github.com/udellc/OptronMini/blob/master/pics/Installation/02b.MaxProj.gif)
 
 
 ## Download Java:
