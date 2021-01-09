@@ -20,9 +20,16 @@ Find these 4 folders in MaxMSP > Library:
 * Optron
 * soundLib
 
-Drag these folders into the following folder on your computer: 
+Drag above folders into the following folder on your computer: 
 
 (User) > Documents > Max 8 > Library 
+![Alt Text](https://github.com/udellc/OptronMini/blob/master/pics/Installation/02.MaxLib.gif)
+
+---
+Find the OptronMini folder in MaxMSP > Projects
+Drag OptronMini folder into:
+
+(User) > Documents > Max 8 > Projects
 ![Alt Text](https://github.com/udellc/OptronMini/blob/master/pics/Installation/02.MaxLib.gif)
 
 
