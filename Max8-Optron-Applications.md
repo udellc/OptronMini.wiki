@@ -53,7 +53,7 @@ Choose the operating system that matches your computer and download.
 
 
 ## Download the FTDI VCP drivers (virtual com port)
-[ftdichip.com/drivers/vcp.htm](ftdichip.com/drivers/vcp.htm)
+[https://ftdichip.com/drivers/vcp-drivers/](https://ftdichip.com/drivers/vcp-drivers/)
 
 Don't download the D2xx drivers.
 You only need to download the VCP drivers.
